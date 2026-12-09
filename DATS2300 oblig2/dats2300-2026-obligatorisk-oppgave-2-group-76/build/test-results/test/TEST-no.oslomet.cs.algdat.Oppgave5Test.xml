@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="no.oslomet.cs.algdat.Oppgave5Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-01T20:47:52.379Z" hostname="DESKTOP-B2B6PR0" time="0.023">
+  <properties/>
+  <testcase name="leggInnTom()" classname="no.oslomet.cs.algdat.Oppgave5Test" time="0.017"/>
+  <testcase name="leggInnDiverse()" classname="no.oslomet.cs.algdat.Oppgave5Test" time="0.003"/>
+  <testcase name="leggInnNull()" classname="no.oslomet.cs.algdat.Oppgave5Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
